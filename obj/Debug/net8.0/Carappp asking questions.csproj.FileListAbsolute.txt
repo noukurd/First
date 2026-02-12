@@ -1,0 +1,14 @@
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.AssemblyInfoInputs.cache
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.AssemblyInfo.cs
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.csproj.CoreCompileInputs.cache
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/bin/Debug/net8.0/Carappp asking questions
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/bin/Debug/net8.0/Carappp asking questions.deps.json
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/bin/Debug/net8.0/Carappp asking questions.runtimeconfig.json
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/bin/Debug/net8.0/Carappp asking questions.dll
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/bin/Debug/net8.0/Carappp asking questions.pdb
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.dll
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/refint/Carappp asking questions.dll
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.pdb
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/Carappp asking questions.genruntimeconfig.cache
+/Users/neegafarhad/Documents/DATAMTIKER/1 SEMESTER/Carappp asking questions/Carappp asking questions/obj/Debug/net8.0/ref/Carappp asking questions.dll
